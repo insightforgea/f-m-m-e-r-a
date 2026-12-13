@@ -1,0 +1,76 @@
+Company ID,Financial Year,Financial Date,Metric,Value,Unit
+JPM,2025,2025-12-31,Total Net Revenue,182447,$ millions
+JPM,2024,2024-12-31,Total Net Revenue,177556,$ millions
+JPM,2023,2023-12-31,Total Net Revenue,158104,$ millions
+JPM,2025,2025-12-31,Total Noninterest Expense,95640,$ millions
+JPM,2024,2024-12-31,Total Noninterest Expense,91797,$ millions
+JPM,2023,2023-12-31,Total Noninterest Expense,87172,$ millions
+JPM,2025,2025-12-31,Pre-provision Profit,86807,$ millions
+JPM,2024,2024-12-31,Pre-provision Profit,85759,$ millions
+JPM,2023,2023-12-31,Pre-provision Profit,70932,$ millions
+JPM,2025,2025-12-31,Provision for Credit Losses,14212,$ millions
+JPM,2024,2024-12-31,Provision for Credit Losses,10678,$ millions
+JPM,2023,2023-12-31,Provision for Credit Losses,9320,$ millions
+JPM,2025,2025-12-31,Net Income,57048,$ millions
+JPM,2024,2024-12-31,Net Income,58471,$ millions
+JPM,2023,2023-12-31,Net Income,49552,$ millions
+JPM,2025,2025-12-31,Basic EPS,20,$ per share
+JPM,2024,2024-12-31,Basic EPS,19,$ per share
+JPM,2023,2023-12-31,Basic EPS,16,$ per share
+JPM,2025,2025-12-31,Diluted EPS,20,$ per share
+JPM,2024,2024-12-31,Diluted EPS,19,$ per share
+JPM,2023,2023-12-31,Diluted EPS,16,$ per share
+JPM,2025,2025-12-31,Book Value Per Share,126,$ per share
+JPM,2024,2024-12-31,Book Value Per Share,116,$ per share
+JPM,2023,2023-12-31,Book Value Per Share,104,$ per share
+JPM,2025,2025-12-31,Tangible Book Value Per Share,107,$ per share
+JPM,2024,2024-12-31,Tangible Book Value Per Share,97,$ per share
+JPM,2023,2023-12-31,Tangible Book Value Per Share,86,$ per share
+JPM,2025,2025-12-31,Cash Dividends Declared Per Share,5,$ per share
+JPM,2024,2024-12-31,Cash Dividends Declared Per Share,4,$ per share
+JPM,2023,2023-12-31,Cash Dividends Declared Per Share,4,$ per share
+JPM,2025,2025-12-31,ROE,17,%
+JPM,2024,2024-12-31,ROE,18,%
+JPM,2023,2023-12-31,ROE,17,%
+JPM,2025,2025-12-31,ROTCE,20,%
+JPM,2024,2024-12-31,ROTCE,22,%
+JPM,2023,2023-12-31,ROTCE,21,%
+JPM,2025,2025-12-31,Liquidity Coverage Ratio,111,%
+JPM,2024,2024-12-31,Liquidity Coverage Ratio,113,%
+JPM,2023,2023-12-31,Liquidity Coverage Ratio,113,%
+JPM,2025,2025-12-31,CET1 Capital Ratio - Standardized,14,%
+JPM,2024,2024-12-31,CET1 Capital Ratio - Standardized,15,%
+JPM,2023,2023-12-31,CET1 Capital Ratio - Standardized,15,%
+JPM,2025,2025-12-31,Tier 1 Capital Ratio - Standardized,15,%
+JPM,2024,2024-12-31,Tier 1 Capital Ratio - Standardized,16,%
+JPM,2023,2023-12-31,Tier 1 Capital Ratio - Standardized,16,%
+JPM,2025,2025-12-31,Total Capital Ratio - Standardized,17,%
+JPM,2024,2024-12-31,Total Capital Ratio - Standardized,18,%
+JPM,2023,2023-12-31,Total Capital Ratio - Standardized,18,%
+JPM,2025,2025-12-31,Loans,1493429,$ millions
+JPM,2024,2024-12-31,Loans,1347988,$ millions
+JPM,2023,2023-12-31,Loans,1323706,$ millions
+JPM,2025,2025-12-31,Total Assets,4424900,$ millions
+JPM,2024,2024-12-31,Total Assets,4002814,$ millions
+JPM,2023,2023-12-31,Total Assets,3875393,$ millions
+JPM,2025,2025-12-31,Deposits,2559320,$ millions
+JPM,2024,2024-12-31,Deposits,2406032,$ millions
+JPM,2023,2023-12-31,Deposits,2400688,$ millions
+JPM,2025,2025-12-31,"Common Stockholders' Equity",342393,$ millions
+JPM,2024,2024-12-31,"Common Stockholders' Equity",324708,$ millions
+JPM,2023,2023-12-31,"Common Stockholders' Equity",300474,$ millions
+JPM,2025,2025-12-31,"Total Stockholders' Equity",362438,$ millions
+JPM,2024,2024-12-31,"Total Stockholders' Equity",344758,$ millions
+JPM,2023,2023-12-31,"Total Stockholders' Equity",327878,$ millions
+JPM,2025,2025-12-31,Closing Share Price,322,$ per share
+JPM,2024,2024-12-31,Closing Share Price,239,$ per share
+JPM,2023,2023-12-31,Closing Share Price,170,$ per share
+JPM,2025,2025-12-31,Market Capitalization,868793,$ millions
+JPM,2024,2024-12-31,Market Capitalization,670618,$ millions
+JPM,2023,2023-12-31,Market Capitalization,489320,$ millions
+JPM,2025,2025-12-31,Common Shares at Period-End,2696,millions
+JPM,2024,2024-12-31,Common Shares at Period-End,2797,millions
+JPM,2023,2023-12-31,Common Shares at Period-End,2876,millions
+JPM,2025,2025-12-31,Employees,318512,count
+JPM,2024,2024-12-31,Employees,317233,count
+JPM,2023,2023-12-31,Employees,309926,count
